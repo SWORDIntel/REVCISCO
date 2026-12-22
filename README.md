@@ -1,7 +1,7 @@
 # CISCORESET - Cisco 4321 ISR Password Reset Tool
 
 [![Python 3.7+](https://img.shields.io/badge/python-3.7+-blue.svg)](https://www.python.org/downloads/)
-[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![SWORD original source: SRSL-1.2](https://img.shields.io/badge/SWORD%20original%20source-SRSL--1.2-blue.svg)](LICENSE)
 
 A robust, production-ready Python tool for automated password recovery on Cisco 4321 ISR routers via direct TTY console connection. Features a beautiful Text User Interface (TUI), comprehensive logging, multiple retry strategies, and full automation of the ROM monitor recovery process.
 
@@ -394,7 +394,7 @@ source venv/bin/activate
 
 ## 📝 License
 
-See [LICENSE](LICENSE) file for details.
+SWORD-owned original source in this distribution is provided under the [SWORD Restricted Source Licence v1.2 (SRSL-1.2)](LICENSE). Valid licence grants for previously distributed copies remain unchanged. Third-party components retain their respective licences.
 
 ## 🤝 Contributing
 
